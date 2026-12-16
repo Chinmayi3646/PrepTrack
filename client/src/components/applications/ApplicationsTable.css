@@ -1,0 +1,249 @@
+
+.applications-section {
+  background: #ffffff;
+  border: 1px solid #eeeeF3;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  color: #20243a;
+  font-size: 18px;
+  margin: 0 0 7px;
+}
+
+.section-heading p {
+  color: #9296a8;
+  font-size: 13px;
+  margin: 0;
+}
+
+.view-all-button {
+  background: #eeeaff;
+  color: #7665ed;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 550px;
+}
+
+.applications-table th {
+  color: #9296a8;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 14px 12px;
+  border-bottom: 1px solid #eeeeF3;
+}
+
+.applications-table td {
+  color: #646a7d;
+  font-size: 13px;
+  padding: 17px 12px;
+  border-bottom: 1px solid #f1f1f5;
+}
+
+.applications-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.company-name {
+  color: #20243a !important;
+  font-weight: 600;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-badge.interview {
+  background: #e8f2ff;
+  color: #2788cf;
+}
+
+.status-badge.applied {
+  background: #eeeaff;
+  color: #7665ed;
+}
+
+.status-badge.selected {
+  background: #e5f7ef;
+  color: #269b72;
+}
+
+.status-badge.rejected {
+  background: #ffebed;
+  color: #e36b78;
+}
+
+@media (max-width: 600px) {
+  .applications-section {
+    padding: 16px;
+  }
+}
+
+.application-filters {
+  display: flex;
+  gap: 12px;
+  margin: 18px 0;
+  flex-wrap: wrap;
+}
+
+.application-filters input,
+.application-filters select {
+  padding: 11px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.application-filters input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.application-filters select {
+  min-width: 160px;
+}
+
+.application-filters input:focus,
+.application-filters select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+@media (max-width: 500px) {
+  .application-filters {
+    flex-direction: column;
+  }
+
+  .application-filters input,
+  .application-filters select {
+    width: 100%;
+  }
+}
+
+/* Table layout improvements */
+
+.applications-table-container {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-top: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.applications-table-container h2 {
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.applications-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.applications-table th,
+.applications-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.applications-table th {
+  background: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.applications-table td {
+  color: #374151;
+  font-size: 14px;
+}
+
+.applications-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Status badges */
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.applied {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-badge.assessment {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.interview {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.status-badge.selected {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Responsive table */
+
+.applications-table-container {
+  overflow-x: auto;
+}
+
+.edit-btn,
+.delete-btn {
+  transition: background 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}

@@ -1,0 +1,61 @@
+
+.upcoming-interviews {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-top: 24px;
+}
+
+.upcoming-interviews h2 {
+  margin-bottom: 18px;
+  color: #1f2937;
+}
+
+.no-interviews {
+  color: #6b7280;
+  padding: 12px 0;
+}
+
+.interview-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.interview-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+}
+
+.interview-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.interview-card p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.interview-date {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 500px) {
+  .interview-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
