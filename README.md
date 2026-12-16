@@ -142,6 +142,17 @@ Code0, an AI-powered VS Code extension, was used as a development assistance too
 
 AI-generated suggestions were reviewed before deciding whether to apply them.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](client/public/screenshots/dashboard.png)
+
+### Applications
+![Applications](client/public/screenshots/applications.png)
+
+### Add Application
+![Add Application](client/public/screenshots/add-application.png)
+
 ## Future Improvements
 
 - User authentication and protected routes.
@@ -150,6 +161,25 @@ AI-generated suggestions were reviewed before deciding whether to apply them.
 - Interview preparation resources.
 - Advanced analytics and progress tracking.
 - Additional security and performance improvements.
+
+## Known Limitations
+
+The current version of PrepTrack is a functional student project with the following limitations:
+
+1. **No user authentication:** The application does not currently include login or registration functionality.
+2. **Single shared application collection:** Applications are not separated by individual user accounts.
+3. **No resume upload:** Resume parsing and document storage are not implemented.
+4. **Basic analytics:** Dashboard statistics focus on application counts and statuses rather than advanced reporting.
+5. **Local development configuration:** The frontend and backend are configured for local development. A production deployment configuration is not included.
+
+## Future Enhancements
+
+- Implement secure user registration and login using JWT.
+- Add individual user accounts and application ownership.
+- Introduce resume upload and parsing.
+- Add interview preparation resources and progress tracking.
+- Deploy the frontend and backend to production hosting.
+- Improve automated testing and security features.
 
 ## Author
 
